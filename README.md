@@ -7,3 +7,16 @@ See hoidla on loodud kooli GitHubi harjutustöö jaoks. Siin on dokumenteeritud 
 - Loodud GitHubi hoidla (Repository).
 - Lisatud ja muudetud README.md fail.
 - Tehtud commitid ja sünkroniseeritud muudatused.
+
+## Projekti eesmärk
+See projekt on loodud GitHubi harjutamiseks ja tööde esitamiseks.
+
+## Kasutamine
+1. Ava projekti hoidla veebis.
+2. Loe README.md faili dokumentatsiooni.
+3. Vaata ja kontrolli tehtud muudatusi.
+
+## Piirangud
+Projekt toetab praegu ainult põhilisi Markdown faile ja ei sisalda keerulist koodi.
+
+Ava projekti hoidla veebis
