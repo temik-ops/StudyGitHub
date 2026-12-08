@@ -19,3 +19,4 @@ See projekt on loodud GitHubi harjutamiseks ja tööde esitamiseks.
 
 ## Piirangud
 Projekt toetab praegu ainult põhilisi Markdown faile ja ei sisalda keerulist koodi.
+- Hoidlas ei tohi kasutada päris paroole ega isiklikke andmeid.
